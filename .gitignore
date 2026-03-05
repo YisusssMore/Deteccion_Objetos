@@ -1,0 +1,11 @@
+.venv
+*.pt
+
+# imagenes generadas
+output_*.jpg
+
+# datasets
+road_users_crops/
+
+# entradas
+input_*.jpg
